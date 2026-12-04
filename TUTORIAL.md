@@ -179,8 +179,14 @@ The bar above the buttons tells you what's happening:
 - **PAUSED · Vol+ to resume**: you paused it yourself.
 - **AUTO-PAUSE**: you stopped moving, so the timer has stopped. It carries on by itself when you ride off.
 - **OFF COURSE**: you left your route (see [section 6](#6-routes)).
+- **GPS BACK · +0.9 KM (ROUTE)**: GPS was lost for a while and is back. The way in between has been added
+  to your distance: along your route (**ROUTE**), by road (**ROAD**) or as a straight line (**LINE**).
+- **RIDE IS PAUSED · NOT RECORDING**: you're moving with the ride paused. Cyclone beeps, buzzes and
+  repeats it every minute until you tap Start.
 
 <img src="docs/img/ride-autopause.jpg" width="300" alt="Banner showing AUTO-PAUSE with the Resume button">
+
+<img src="docs/img/gps-back.jpg" width="260" alt="Ride screen after a GPS gap: the banner says GPS BACK · +0.9 KM (ROUTE), and the distance carries on as if GPS had never gone">
 
 ### The four pages
 
@@ -235,6 +241,9 @@ plain, for reading in the sun.
   battery. It wakes up when you pick the phone up.
 - **Screen off**: the ride keeps recording once a second with the screen off, as long as Cyclone is
   exempt from battery optimisation (see [section 1](#stop-android-from-cutting-your-recording)).
+- **GPS lost** (tunnels, tall buildings, deep valleys): the ride keeps recording. When GPS comes back,
+  Cyclone fills in the way you rode in between, along your route if you follow one, otherwise by road
+  (or a straight line), and adds it to your distance and to the saved track.
 - If the phone or Cyclone restarts in the middle of a ride, the same ride carries on when Cyclone opens again.
 
 ---
@@ -285,7 +294,7 @@ Tap **Routes** on the home screen.
 
 Tap **Workouts** on the home screen.
 
-<img src="docs/img/workouts.jpg" width="300" alt="Workouts screen with Import .zwo, Intervals.icu and the built-in sessions">
+<img src="docs/img/workouts.jpg" width="300" alt="Workouts screen: Stop workout, Import file, Intervals.icu and the built-in sessions, with an imported heart-rate workout selected">
 
 1. Set your **FTP** and **age or max HR** first in **Options → Rider & zones** (and tap **Save rider**).
    Power targets use your FTP, heart rate targets use your max HR.
@@ -293,12 +302,15 @@ Tap **Workouts** on the home screen.
    sweet spot, threshold, VO2max, sprints).
 3. The workout starts when you start the ride (or straight away if you're already recording). Each step
    gets its own lap, and Cyclone beeps 3-2-1 before the next step. The data page shows the step, the time
-   left and the target: **▲** push harder, **▼** ease off, **✓** on target.
+   left and the target: **▲** push harder, **▼** ease off, **✓** on target. Steps can have a power,
+   heart rate or cadence target, and a note from your coach (spoken when the ride voice is on).
+
+   <img src="docs/img/workout-ride-day.jpg" width="260" alt="Ride screen during a workout: the purple card shows Endurance HR + cadence, step 1 of 8, the coach's note Easy spin, relax your shoulders, the time left, 100–106 bpm and the next step">
 4. **Stop workout** ends it. The ride itself goes on.
 
 More workouts:
 
-- **Import .zwo**: a Zwift workout file.
+- **Import file**: a Zwift workout (.zwo) or an Intervals.icu workout (.json).
 - **Intervals.icu**: fetches your planned workouts for the next 7 days. Connect Intervals.icu on the
   **Online** screen first (see [section 8](#strava-and-intervalsicu)).
 
