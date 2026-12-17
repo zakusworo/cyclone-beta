@@ -6,6 +6,14 @@ the app also offers each new version as a notification.
 Version numbers are **major.minor.patch**: the last number goes up for very small changes and fixes, the
 middle one for small updates, the first one for major updates.
 
+## 0.21.2 · 2026-12-17 · Lorne
+
+Climbing during the ride no longer reads far too low on slow climbs.
+
+**Fixed**
+- **Climbing read far too low on phones without a barometer.** Every time you slowed below 5.4 km/h, metres already climbed but not yet counted were thrown away. A slow climb with a few stops could lose half of its climbing or more. Those metres are now kept. Found after a rider reported 160 m on a ride from 696 m up to 1007 m. Phones with a barometer are not affected.
+- **Pushing the bike uphill now counts.** On phones without a barometer the altitude stood still below 5.4 km/h; it now follows you from about 3 km/h.
+
 ## 0.21.1 · 2026-12-14 · Mayoral
 
 Climbing during the ride now matches the upload, cleaner ride files and problem reports that no longer go missing.
